@@ -1,0 +1,20 @@
+<ui:composition template="/templates/base.xhtml"
+xmlns="http://www.w3.org/1999/xhtml"
+xmlns:h="jakarta.faces.html"
+xmlns:ui="jakarta.faces.facelets">
+<ui:define name="header">
+<ui:include src="/templates/header.xhtml" />
+</ui:define>
+<ui:define name="content">
+<h:form id="userForm">
+    <h:messages id="messages" />
+    名前：<h:inputText id="name" value="#{userBean.name}" />
+    生年月日（yyyy-MM-dd）：<h:inputText id="birthDate" value="#{userBean.birthDate}" converter="dateConverter" />
+    <h:commandButton id="submit" value="登録" action="#{userBean.register}" />
+</h:form>
+<p id="result">#{userBean.result}</p>
+</ui:define>
+<ui:define name="footer">
+<ui:include src="/templates/footer.xhtml" />
+</ui:define>
+</ui:composition>

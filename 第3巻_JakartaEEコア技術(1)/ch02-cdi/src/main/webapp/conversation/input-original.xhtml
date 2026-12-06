@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:h="jakarta.faces.html">
+    <h:head>
+        <title>入力（動作しない例）</title>
+    </h:head>
+    <h:body>
+        <h:form>
+            #{userRegConv.begin()}
+            <h:inputText value="#{userRegConv.name}" />
+            <h:inputText value="#{userRegConv.email}" />
+            <h:commandButton value="確認へ" action="confirm.xhtml" />
+        </h:form>
+    </h:body>
+</html>

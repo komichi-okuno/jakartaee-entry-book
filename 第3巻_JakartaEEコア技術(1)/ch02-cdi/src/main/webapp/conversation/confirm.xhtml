@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:h="jakarta.faces.html">
+    <h:head>
+        <title>確認</title>
+    </h:head>
+    <h:body>
+        <h:form>
+            <h:outputText value="#{userRegConv.name}" />
+            <h:outputText value="#{userRegConv.email}" />
+            <h:commandButton value="登録" action="#{userRegConv.complete}" />
+        </h:form>
+    </h:body>
+</html>

@@ -1,0 +1,25 @@
+# Maven のビルド成果物（mvn で自動生成される）
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+bin/
+
+# IntelliJ IDEA / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS が自動で作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ログ・一時ファイル
+*.log
+*.tmp
+*.swp
+*~
